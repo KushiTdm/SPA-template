@@ -1,0 +1,26 @@
+// Admin /admin/ (rendez-vous) : généré par portfolio-backend/rdv-kit/deploy.py
+{
+  "name": "loree-spa",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/admin",
+      "/admin/*"
+    ]
+  },
+  "main": "worker/rdv-admin.js",
+  "vars": {
+    "PORTFOLIO_API": "https://itrsqfuqzatqxhlorlzc.supabase.co/functions/v1/portfolio",
+    "PORTFOLIO_TENANT": "loree-spa",
+    "BRAND": {
+      "name": "L'Orée",
+      "mono": "LO",
+      "dark": "#1A1A1A",
+      "accent": "#B89B6E",
+      "ivory": "#F7F4EF"
+    }
+  }
+}

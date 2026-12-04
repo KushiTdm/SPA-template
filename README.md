@@ -66,3 +66,13 @@ design-reference/ # maquette d'origine Claude Design (référence, non utilisée
   `next.config.mjs` pour une éventuelle migration vers `next/image`.
 - La maquette d'origine (HTML + JSX chargés via Babel dans le navigateur) est
   conservée dans `design-reference/`.
+
+<!-- deploiement:auto -->
+## Déploiement (mis à jour le 01/12/2026)
+
+- **Hébergeur : Cloudflare Workers** (assets statiques), worker `loree-spa`, compte Cloudflare NeuraWeb.
+- URL : https://loree-spa.san3neb.workers.dev
+- **Déployer depuis la CLI** : `npm run build && npx wrangler deploy` (config `wrangler.jsonc`, dossier publié `out/`).
+- Next.js en export statique (`output: "export"`) : le build produit `out/`.
+- Le dépôt GitHub `KushiTdm/SPA-template` sert d'**historique seulement** : un `git push` ne déploie rien (aucun build Cloudflare relié au dépôt).
+- Sécurité des dépendances : `CHECK_ONLY=1 ONLY='<dossier>' ./fix-vulnerabilites.sh` depuis `Projets Dev/` (seuils dans `scripts/security-floors.cjs`, failles de la veille Supabase).
