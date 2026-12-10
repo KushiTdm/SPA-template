@@ -26,16 +26,16 @@ const jost = Jost({
 
 export const metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://loree-spa.san3neb.workers.dev"),
-  title: "L'ORÉE — Spa & Bien-être, Paris",
+  title: "L'ORÉE — Spa et Bien-être, Paris",
   description:
     "Maison L'Orée, Paris VIIIᵉ. Un spa et une maison de bien-être : soins signatures, massages, hammam, piscine et boutique. Ouvert tous les jours.",
   openGraph: {
-    title: "L'ORÉE — Spa & Bien-être, Paris",
+    title: "L'ORÉE — Spa et Bien-être, Paris",
     description:
-      "Une parenthèse hors du temps au cœur de Paris. Soins, hammam, piscine et boutique.",
+      "Maison de soins à Paris : soins du visage et du corps, hammam, piscine intérieure et boutique.",
     type: "website",
     locale: "fr_FR",
-    images: [{ url: "/images/og.jpg", width: 1200, height: 630, alt: "Maison L'Orée — Spa & Bien-être" }],
+    images: [{ url: "/images/og.jpg", width: 1200, height: 630, alt: "Maison L'Orée — Spa et Bien-être" }],
   },
 };
 
