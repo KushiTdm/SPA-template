@@ -195,7 +195,7 @@ export function BookingModal({ open, t, onClose, initialCat = null }) {
                   </div>
                   <label className="bk-field"><span>{b.fields.notes}</span>
                     <textarea rows="3" value={form.notes} onChange={(e) => setForm({ ...form, notes: e.target.value })} /></label>
-                  <p className="bk-note">{lang === "en" ? "NeuraWeb demo: your booking reaches the spa's admin app. Do not enter real data; everything is erased within an hour." : "Démo NeuraWeb : votre réservation arrive dans l'application de gestion. N'entrez pas de données réelles, tout est effacé sous 1 h."}</p>
+                  <p className="bk-note">{lang === "en" ? "Your details are used only to handle this request and are deleted automatically within 1 hour." : "Vos informations servent uniquement à traiter cette demande et sont effacées automatiquement sous 1 heure."}</p>
                 </div>
               </div>
             )}
