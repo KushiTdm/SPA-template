@@ -71,7 +71,6 @@ export function MenuOverlay({ open, t, onClose, onBook, onNav }) {
             <div className="menu-contact-label">{t.menu.contactLabel}</div>
             <div className="menu-contact-lines">
               {t.menu.address.map((l, i) => <div key={i}>{l}</div>)}
-              <a href={`tel:${t.menu.phone.replace(/\s/g, "")}`}>{t.menu.phone}</a>
               <a href={`mailto:${t.menu.email}`}>{t.menu.email}</a>
             </div>
           </div>

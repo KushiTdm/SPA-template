@@ -184,10 +184,6 @@ export function CtaBlock({ t, onBook }) {
           <p className="cta-line">{d.line}</p>
           <div className="cta-actions">
             <Button variant="solid" light onClick={onBook}>{t.cta.reserve}</Button>
-            <a className="cta-phone" href={`tel:${d.phone.replace(/\s/g, "")}`}>
-              <span className="cta-phone-label">{d.phoneLabel}</span>
-              <span className="cta-phone-num">{d.phone}</span>
-            </a>
           </div>
         </Reveal>
       </div>
